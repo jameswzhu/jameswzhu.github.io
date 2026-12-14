@@ -16,6 +16,7 @@ author: James Zhu
 navbar-links:
   CV: "assets/pdf/James_Zhu_CV.pdf"
   Research: "research"
+  Publications: "publications"
   Teaching: "teaching"
   Outreach: "outreach"
   Percy: "percy"
@@ -39,8 +40,8 @@ round-avatar: false
 # Select the social network links that you want to show in the footer.
 # Uncomment the links you want to show and add your information to each one.
 social-network-links:
-  email: "jameszhu@andrew.cmu.edu"
-  google-scholar: "citations?user=3XdnoEYAAAAJ"
+  email: "jxz1636@miami.edu"
+  google-scholar: "citations?user=lltvRaIAAAAJ"
 #  rss: true  # remove this line if you don't want to show an RSS link at the bottom
 #  facebook: deanattali
 #  github: jameswzhu
@@ -258,4 +259,3 @@ plugins:
 
 # Beautiful Jekyll / Dean Attali
 # 2fc73a3a967e97599c9763d05e564189
-

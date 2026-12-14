@@ -41,8 +41,12 @@ layout: page
         <a class="pub-link" href="{{ post.url | relative_url }}">Summary</a>
         {% if post.paper-url %}<a class="pub-link" href="{{ post.paper-url | relative_url }}">{{ post.paper-label | default: "Paper" }}</a>{% endif %}
         {% if post.video-url %}<a class="pub-link" href="{{ post.video-url }}">Video</a>{% endif %}
+      </div>
+      {% if post.tags.size > 0 %}
+      <div class="pub-tags">
         {% for tag in post.tags %}<span class="pub-tag">{{ tag }}</span>{% endfor %}
       </div>
+      {% endif %}
     </div>
   </li>
   {% endfor %}
