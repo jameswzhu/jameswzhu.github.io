@@ -1,0 +1,43 @@
+---
+layout: page
+---
+
+{% assign area = site.data.research_areas | where: "key", page.area | first %}
+
+<p class="area-back"><a href="{{ '/research' | relative_url }}">&larr; All research areas</a></p>
+
+<div class="area-head area-head-page">
+  <img class="area-image" src="{{ area.image | relative_url }}" alt="" loading="lazy">
+  <p class="area-summary">{{ area.summary }}</p>
+</div>
+
+{{ content }}
+
+<h2 class="pubs-heading">Publications</h2>
+<ol class="pub-list">
+  {% for pub in site.data.publications %}
+    {% if pub.status == "published" and pub.areas contains area.key %}
+      {% include pub-item.html pub=pub image=true %}
+    {% endif %}
+  {% endfor %}
+</ol>
+
+{% assign has_review = false %}
+{% for pub in site.data.publications %}{% if pub.status == "review" and pub.areas contains area.key %}{% assign has_review = true %}{% endif %}{% endfor %}
+{% if has_review %}
+<h2 class="pubs-heading">Under review</h2>
+<ol class="pub-list">
+  {% for pub in site.data.publications %}
+    {% if pub.status == "review" and pub.areas contains area.key %}
+      {% include pub-item.html pub=pub %}
+    {% endif %}
+  {% endfor %}
+</ol>
+{% endif %}
+
+<p class="area-other">
+  Other areas:
+  {% for other in site.data.research_areas %}{% if other.key != area.key %}
+  <a href="{{ other.page | relative_url }}">{{ other.title }}</a>{% unless forloop.last %} &middot; {% endunless %}
+  {% endif %}{% endfor %}
+</p>

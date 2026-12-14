@@ -1,0 +1,29 @@
+{%- comment -%}
+  One publication. Usage: {% include pub-item.html pub=pub image=true %}
+  image=true shows the thumbnail card layout; otherwise a compact text entry.
+{%- endcomment -%}
+{%- assign pub = include.pub -%}
+{%- capture main_link -%}{% if pub.post %}{{ pub.post | relative_url }}{% elsif pub.link %}{{ pub.link | relative_url }}{% endif %}{%- endcapture -%}
+<li class="pub-card{% unless include.image and pub.image %} pub-card-compact{% endunless %}" data-areas="{{ pub.areas | join: '|' }}">
+  {% if include.image and pub.image %}
+  <a class="pub-thumb" href="{{ main_link }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ pub.image | relative_url }}" alt="" loading="lazy">
+  </a>
+  {% endif %}
+  <div class="pub-body">
+    <div class="pub-venue">
+      <span class="pub-year">{{ pub.year }}</span>
+      {% if pub.status == "review" %}<span class="pub-status">Under review</span>{% endif %}
+      <span class="pub-venue-name">{{ pub.venue }}</span>
+    </div>
+    <h3 class="pub-title">{% if main_link != "" %}<a href="{{ main_link }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+    <p class="pub-authors">{{ pub.authors | replace: "James Zhu", "<strong>James Zhu</strong>" }}{% if pub.equal %} <span class="pub-note">(*equal contribution)</span>{% endif %}</p>
+    {% if pub.post or pub.link or pub.video %}
+    <div class="pub-actions">
+      {% if pub.post %}<a class="pub-link" href="{{ pub.post | relative_url }}">Summary</a>{% endif %}
+      {% if pub.link %}<a class="pub-link" href="{{ pub.link | relative_url }}">{{ pub.link_label | default: "Paper" }}</a>{% endif %}
+      {% if pub.video %}<a class="pub-link" href="{{ pub.video }}">Video</a>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</li>
