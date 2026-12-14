@@ -8,7 +8,6 @@
 #   status    published | review       (review = under review; shown in its own section)
 #   areas     one or more keys from _data/research_areas.yml
 #   link      paper / PDF / DOI link (optional)
-#   post      path to a summary post on this site (optional)
 #   video     talk or demo video (optional)
 #   image     thumbnail shown on area pages (optional)
 #   featured  true = highlighted on the Research page for its area
@@ -22,8 +21,7 @@
   type: conference
   status: published
   areas: [legged]
-  link: "https://hal.science/hal-05488973/document"
-  post: "/2026-06-02-contact-robust/"
+  link: "https://ieeexplore.ieee.org/document/11697257"
   image: "/assets/img/soft_landing.png"
   featured: true
 
@@ -43,7 +41,6 @@
   status: published
   areas: [uncertainty]
   link: "https://ieeexplore.ieee.org/abstract/document/11122655"
-  post: "/2025-08-11-super-mpc/"
   image: "/assets/img/super_mpc.png"
   featured: true
 
@@ -65,7 +62,6 @@
   areas: [uncertainty]
   link: "/assets/pdf/2025_IROS_Workshop_Poster.pdf"
   link_label: "Poster"
-  post: "/2025-10-20-observation-augmentation/"
   image: "/assets/img/observation_augmentation.png"
   featured: true
 
@@ -87,7 +83,6 @@
   status: published
   areas: [legged]
   link: "https://ieeexplore.ieee.org/document/10611641"
-  post: "/2024-05-15-convergent-ilqr/"
   video: "https://www.youtube.com/watch?v=EaUzGOmvvlM"
   image: "/assets/img/quad_comparison.jpg"
   featured: true
@@ -100,7 +95,6 @@
   status: published
   areas: [legged]
   link: "/assets/pdf/beamwalking.pdf"
-  post: "/2024-05-17-beamwalking/"
   image: "/assets/img/beamwalking.png"
 
 - title: "Navigating a Complex World: Improving Robot Outcomes Through Social, Regulatory, and Control Theoretic Approaches"
@@ -112,7 +106,6 @@
   areas: [legged, society]
   link: "/assets/pdf/James_Zhu_Thesis.pdf"
   link_label: "Thesis"
-  post: "/2024-09-06-thesis-defense/"
   image: "/assets/img/deployment_stack.png"
 
 - title: "Double-Anonymous Review for Robotics"
@@ -132,7 +125,6 @@
   status: published
   areas: [society]
   link: "https://ieeexplore.ieee.org/abstract/document/10309428"
-  post: "/2023-08-31-grounding-robots/"
   video: "https://www.youtube.com/watch?v=dce7EnUBWqU"
   image: "/assets/img/delivery_robot.jpg"
   featured: true
@@ -145,7 +137,6 @@
   status: published
   areas: [legged]
   link: "https://ieeexplore.ieee.org/document/9811782"
-  post: "/2022-05-25-hybrid-event-shaping/"
   video: "https://www.youtube.com/watch?v=oLRKRzsb5uo"
   image: "/assets/img/hybrid_event_shaping_icra_2022.jpg"
 
@@ -158,7 +149,6 @@
   areas: [society]
   link: "https://www.andrew.cmu.edu/user/amj1/papers/How_Locomotion_Methods_Dictate_Drone_Ethics.pdf"
   link_label: "Abstract"
-  post: "/2022-05-27-drone-locomotion-ethics/"
   image: "/assets/img/roboethics_icra_2022.jpg"
   featured: true
 
@@ -182,7 +172,6 @@
   areas: [society]
   link: "/assets/pdf/food_pantry.pdf"
   link_label: "Thesis chapter"
-  post: "/2024-06-28-food-pantry/"
   image: "/assets/img/delivery.jpg"
 
 - title: "Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types"
