@@ -40,6 +40,7 @@ round-avatar: false
 # Uncomment the links you want to show and add your information to each one.
 social-network-links:
   email: "jameszhu@andrew.cmu.edu"
+  google-scholar: "citations?user=3XdnoEYAAAAJ"
 #  rss: true  # remove this line if you don't want to show an RSS link at the bottom
 #  facebook: deanattali
 #  github: jameswzhu
@@ -62,13 +63,12 @@ social-network-links:
 #  calendly: yourname
 #  mastodon: instance.url/@username
 #  ORCID: your ORCID ID
-google-scholar: "https://scholar.google.com/citations?user=3XdnoEYAAAAJ&hl=en&oi=ao"
 #  discord: invite/invite_code or users/userid 
 #  kaggle: yourname
 
 # If you want your website to generate an RSS feed, provide a description
 # The URL for the feed will be https://<your_website>/feed.xml
-rss-description: This website is a virtual proof that I'm awesome
+rss-description: Research updates from James Zhu on robust control, legged and aerial robots, and robot ethics
 
 # --- General options --- #
 
@@ -107,8 +107,8 @@ navbar-text-col: "#FFF5EE"
 navbar-border-col: "#EDC75E"
 page-col: "#FFF5EE"
 text-col: "#00001a"
-link-col: "#ED745E"
-hover-col: "#ED745E"
+link-col: "#C2452E"
+hover-col: "#5B45D6"
 footer-col: "#745EED"
 footer-text-col: "#FFF5EE"
 footer-link-col: "#EDC75E"

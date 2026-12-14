@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Career Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -11,7 +13,6 @@
     font-family: 'Figtree', sans-serif;
     background: #FFF5EE;
     color: #00001a;
-    min-height: 100vh;
   }
 
   header {
@@ -81,7 +82,11 @@
     transition: r 0.18s ease, filter 0.18s ease;
   }
 
-  .pin-group:hover .pin-dot { r: 14; }
+  .pin-group:hover .pin-dot,
+  .pin-group:focus .pin-dot,
+  .pin-group.is-active .pin-dot { r: 14; }
+  .pin-group:focus { outline: none; }
+  .pin-group:focus-visible .pin-dot { stroke: #00001a; }
 
   .tooltip {
     position: absolute;
@@ -114,6 +119,18 @@
   .tooltip .tt-city { color: #999; margin-top: 1px; font-size: 0.74rem; }
   .tooltip .tt-years { color: #aaa; margin-top: 4px; font-size: 0.78rem; font-style: italic; }
 
+  /* Small screens: compact side-by-side tooltip so it fits inside the short map */
+  @media (max-width: 600px) {
+    header { padding: 1.25rem 1rem 0.5rem; }
+    header h1 { font-size: 1.5rem; }
+    .tooltip { width: 230px; display: flex; align-items: stretch; }
+    .tooltip .tt-photo { width: 72px; height: auto; min-height: 72px; flex: none; }
+    .tooltip .tt-body { padding: 0.5rem 0.65rem; }
+    .tooltip .tt-role { font-size: 0.8rem; }
+    .tooltip .tt-inst, .tooltip .tt-years { font-size: 0.72rem; }
+    .tooltip .tt-city { font-size: 0.68rem; }
+  }
+
   footer {
     text-align: center;
     font-family: 'Figtree', sans-serif;
@@ -135,7 +152,7 @@
 
 <header>
   <h1>My Journey</h1>
-  <p>hover a pin to explore</p>
+  <p>hover or tap a pin to explore</p>
 </header>
 
 <div id="map-wrap">
@@ -214,8 +231,17 @@ function drawPins() {
 
   POSITIONS.forEach(p => {
     const [px, py] = projection([p.lon, p.lat]);
-    const g = svg.append("g").attr("class", "pin-group");
+    const g = svg.append("g")
+      .attr("class", "pin-group")
+      .attr("tabindex", 0)
+      .attr("role", "button")
+      .attr("aria-label", `${p.role}, ${p.inst}, ${p.city}, ${p.years}`);
 
+    // Invisible, finger-sized hit area so pins are easy to tap on small screens
+    g.append("circle")
+      .attr("cx", px).attr("cy", py)
+      .attr("r", 34)
+      .attr("fill", "transparent");
     g.append("circle")
       .attr("cx", px).attr("cy", py)
       .attr("r", 18)
@@ -231,7 +257,7 @@ function drawPins() {
       .attr("class", "pin-dot")
       .style("filter", "drop-shadow(0 1px 3px rgba(0,0,0,0.18))");
 
-    g.on("mouseenter", function(event) {
+    function show(event) {
       ttPhoto.src         = p.image;
       ttPhoto.alt         = p.inst;
       ttRole.textContent  = p.role;
@@ -240,22 +266,59 @@ function drawPins() {
       ttYears.textContent = p.years;
       tooltip.style.borderTopColor = p.color;
       tooltip.classList.add("visible");
+      svg.selectAll(".pin-group").classed("is-active", false);
+      g.classed("is-active", true);
       moveTip(event);
-    })
-    .on("mousemove", moveTip)
-    .on("mouseleave", () => tooltip.classList.remove("visible"));
+    }
+    function hide() {
+      tooltip.classList.remove("visible");
+      g.classed("is-active", false);
+    }
+    // Pin position in page pixels, used when there is no pointer (keyboard / tap)
+    function pinEvent() {
+      const r = g.select(".pin-dot").node().getBoundingClientRect();
+      return { clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 };
+    }
+    g.on("mouseenter", show)
+     .on("mousemove", moveTip)
+     .on("mouseleave", hide)
+     .on("focus", () => show(pinEvent()))
+     .on("blur", hide)
+     .on("click", (event) => {
+        event.stopPropagation();
+        show(pinEvent());
+     })
+     .on("keydown", (event) => { if (event.key === "Escape") { hide(); g.node().blur(); } });
+  });
+  // Tap anywhere else to dismiss on touch screens
+  document.addEventListener("click", () => {
+    tooltip.classList.remove("visible");
+    svg.selectAll(".pin-group").classed("is-active", false);
   });
 
   function moveTip(event) {
     const rect = mapWrap.getBoundingClientRect();
+    const tw = tooltip.offsetWidth || 220, th = tooltip.offsetHeight || 200;
     let x = event.clientX - rect.left + 16;
     let y = event.clientY - rect.top - 12;
-    if (x + 232 > rect.width) x = event.clientX - rect.left - 240;
-    if (y + 210 > rect.height) y = event.clientY - rect.top - 210;
+    if (x + tw + 8 > rect.width) x = event.clientX - rect.left - tw - 16;
+    if (x < 4) x = Math.max(4, (rect.width - tw) / 2);
+    if (y + th > rect.height) y = event.clientY - rect.top - th;
+    if (y < 4) y = 4;
     tooltip.style.left = x + "px";
     tooltip.style.top  = y + "px";
   }
 }
+
+// Tell the embedding page how tall this map is so the iframe fits on every screen size
+function reportHeight() {
+  if (window.parent !== window) {
+    window.parent.postMessage({ type: "journey-map-height", height: document.documentElement.scrollHeight }, "*");
+  }
+}
+window.addEventListener("load", reportHeight);
+window.addEventListener("resize", reportHeight);
+reportHeight();
 </script>
 </body>
 </html>

@@ -5,23 +5,10 @@ subtitle: 2022 IEEE ICRA Workshop on Addressing Ethical and Technical Challenges
 thumbnail-img: /assets/img/ghost_robotics_sniper.jpg
 share-img: /assets/img/ghost_robotics_sniper.jpg
 tags: [ethics]
+paper-url: https://www.andrew.cmu.edu/user/amj1/papers/How_Locomotion_Methods_Dictate_Drone_Ethics.pdf
+paper-label: Abstract
 ---
 
-<style>
-  .button {
-    display: inline-block;
-    padding: 10px 15px;
-    margin: 10px 0;
-    font-size: 16px;
-    color: #FFF5EE;
-    background: #ED745E;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: 600;
-    border: 2px solid #EDC75E
-  }
-  .button:hover { background: #ED745E; color: #FFF5EE; }
-</style>
 
 **This was my first attempt at addressing ethical issues in robotics, and paved the way for a whole line of research I'm very passionate about.**
 

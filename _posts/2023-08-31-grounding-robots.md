@@ -5,23 +5,11 @@ subtitle: 2023 IEEE RO-MAN
 thumbnail-img: /assets/img/delivery.jpg
 share-img: /assets/img/delivery.jpg
 tags: [ethics]
+paper-url: https://ieeexplore.ieee.org/abstract/document/10309428
+paper-label: Paper
+video-url: https://www.youtube.com/watch?v=dce7EnUBWqU
 ---
 
-<style>
-  .button {
-    display: inline-block;
-    padding: 10px 15px;
-    margin: 10px 0;
-    font-size: 16px;
-    color: #FFF5EE;
-    background: #ED745E;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: 600;
-    border: 2px solid #EDC75E
-  }
-  .button:hover { background: #ED745E; color: #FFF5EE; }
-</style>
 
 **This was my first full-length paper on legal perspectives of robotics and was a very exciting, self-driven project.**
 

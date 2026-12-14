@@ -5,23 +5,11 @@ subtitle: 2022 IEEE ICRA
 thumbnail-img: /assets/img/paddle_juggler.jpg
 share-img: /assets/img/paddle_juggler.jpg
 tags: [legged robots, robust control]
+paper-url: https://ieeexplore.ieee.org/document/9811782
+paper-label: Paper
+video-url: https://www.youtube.com/watch?v=oLRKRzsb5uo
 ---
 
-<style>
-  .button {
-    display: inline-block;
-    padding: 10px 15px;
-    margin: 10px 0;
-    font-size: 16px;
-    color: #FFF5EE;
-    background: #ED745E;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: 600;
-    border: 2px solid #EDC75E
-  }
-  .button:hover { background: #ED745E; color: #FFF5EE; }
-</style>
 
 **This was my first paper as a PhD student.**
 

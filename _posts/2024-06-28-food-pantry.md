@@ -5,23 +5,10 @@ subtitle: In Preparation
 thumbnail-img: /assets/img/delivery_robot.jpg
 share-img: /assets/img/delivery_robot.jpg
 tags: [ethics]
+paper-url: /assets/pdf/food_pantry.pdf
+paper-label: Thesis chapter
 ---
 
-<style>
-  .button {
-    display: inline-block;
-    padding: 10px 15px;
-    margin: 10px 0;
-    font-size: 16px;
-    color: #FFF5EE;
-    background: #ED745E;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: 600;
-    border: 2px solid #EDC75E
-  }
-  .button:hover { background: #ED745E; color: #FFF5EE; }
-</style>
 
 **This was the product of my internship at the RAI Institute during Spring 2024. Full paper is in preparation.**
 

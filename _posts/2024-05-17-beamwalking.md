@@ -5,23 +5,10 @@ subtitle: 2024 IEEE ICRA Workshop on Advancements in Trajectory Optimization and
 thumbnail-img: /assets/img/beamwalking.png
 share-img: /assets/img/beamwalking.png
 tags: [legged robots, robust control]
+paper-url: https://atompc-workshop.github.io/papers/
+paper-label: Paper
 ---
 
-<style>
-  .button {
-    display: inline-block;
-    padding: 10px 15px;
-    margin: 10px 0;
-    font-size: 16px;
-    color: #FFF5EE;
-    background: #ED745E;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: 600;
-    border: 2px solid #EDC75E
-  }
-  .button:hover { background: #ED745E; color: #FFF5EE; }
-</style>
 
 **Full paper is in preparation.**
 

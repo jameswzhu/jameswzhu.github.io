@@ -5,23 +5,10 @@ subtitle: Thesis Defense
 thumbnail-img: /assets/img/deployment_stack.png
 share-img: /assets/img/deployment_stack.png
 tags: [thesis]
+paper-url: /assets/pdf/James_Zhu_Thesis.pdf
+paper-label: Thesis
 ---
 
-<style>
-  .button {
-    display: inline-block;
-    padding: 10px 15px;
-    margin: 10px 0;
-    font-size: 16px;
-    color: #FFF5EE;
-    background: #ED745E;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: 600;
-    border: 2px solid #EDC75E
-  }
-  .button:hover { background: #ED745E; color: #FFF5EE; }
-</style>
 
 **As of September 6th, 2024, I have officially defended my thesis!**
 
