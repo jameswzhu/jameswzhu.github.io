@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: research
 title: Research
 ---
 

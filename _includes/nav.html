@@ -27,7 +27,11 @@
         {% else %}
           {%- assign nav_target = link[1] | prepend: "/" | replace: "//", "/" -%}
           {%- assign nav_page = page.url | replace: ".html", "" -%}
-          <li class="nav-item{% if nav_page == nav_target %} active{% endif %}">
+          {%- assign nav_prefix = nav_target | append: "/" -%}
+          {%- assign nav_active = false -%}
+          {%- if nav_page == nav_target -%}{%- assign nav_active = true -%}{%- endif -%}
+          {%- if nav_page contains nav_prefix -%}{%- assign nav_active = true -%}{%- endif -%}
+          <li class="nav-item{% if nav_active %} active{% endif %}">
             <a class="nav-link" href="{{ link[1] | relative_url }}"{% if nav_page == nav_target %} aria-current="page"{% endif %}>{{ link[0] }}</a>
           </li>
         {%- endif -%}

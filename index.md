@@ -9,8 +9,8 @@ layout: page
     <p class="home-focus">Robust control, learning, and social factors for robots in public environments.</p>
     <div class="home-links">
       <a class="button" href="/assets/pdf/James_Zhu_CV.pdf"><i class="fas fa-file-alt" aria-hidden="true"></i> CV</a>
-      <a class="button button-outline" href="https://scholar.google.com/citations?user=3XdnoEYAAAAJ"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
-      <a class="button button-outline" href="mailto:jameszhu@andrew.cmu.edu"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+      <a class="button button-outline" href="https://scholar.google.com/citations?user=lltvRaIAAAAJ"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
+      <a class="button button-outline" href="mailto:jxz1636@miami.edu"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
     </div>
   </div>
 </div>

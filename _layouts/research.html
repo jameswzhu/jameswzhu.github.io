@@ -1,0 +1,44 @@
+---
+layout: page
+---
+
+{{ content }}
+
+{% assign pubs = site.data.publications %}
+
+<nav class="area-jump" aria-label="Research areas">
+  {% for area in site.data.research_areas %}
+  <a href="#{{ area.key }}">{{ area.title }}</a>
+  {% endfor %}
+</nav>
+
+{% for area in site.data.research_areas %}
+{% assign area_count = 0 %}
+{% for pub in pubs %}{% if pub.status == "published" and pub.areas contains area.key %}{% assign area_count = area_count | plus: 1 %}{% endif %}{% endfor %}
+<section class="area" id="{{ area.key }}">
+  <div class="area-head">
+    <img class="area-image" src="{{ area.image | relative_url }}" alt="" loading="lazy">
+    <div>
+      <h2 class="area-title"><a href="{{ area.page | relative_url }}">{{ area.title }}</a></h2>
+      <p class="area-summary">{{ area.summary }}</p>
+    </div>
+  </div>
+
+  <h3 class="area-subhead">Selected papers</h3>
+  <ol class="pub-list">
+    {% assign shown = 0 %}
+    {% for pub in pubs %}
+      {% if shown < 3 and pub.featured and pub.status == "published" and pub.areas contains area.key %}
+        {% include pub-item.html pub=pub %}
+        {% assign shown = shown | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+  </ol>
+  <a class="area-more" href="{{ area.page | relative_url }}">All {{ area_count }} papers in {{ area.title }} &rarr;</a>
+</section>
+{% endfor %}
+
+<div class="research-footer">
+  <a class="button" href="{{ '/publications' | relative_url }}">Full publication list</a>
+  <a class="button button-outline" href="https://scholar.google.com/{{ site.social-network-links.google-scholar }}"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
+</div>

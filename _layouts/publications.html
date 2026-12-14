@@ -1,0 +1,60 @@
+---
+layout: page
+---
+
+{{ content }}
+
+<div class="pub-filters" role="group" aria-label="Filter publications by research area">
+  <button type="button" class="pub-filter is-active" data-filter="all" aria-pressed="true">All</button>
+  {% for area in site.data.research_areas %}
+  <button type="button" class="pub-filter" data-filter="{{ area.key }}" aria-pressed="false">{{ area.title }}</button>
+  {% endfor %}
+</div>
+
+{% assign current_year = "" %}
+{% for pub in site.data.publications %}
+  {% if pub.status == "published" %}
+    {% assign y = pub.year | append: "" %}
+    {% if y != current_year %}
+      {% unless current_year == "" %}</ol></section>{% endunless %}
+      <section class="pub-year-group"><h2 class="pub-year-heading">{{ y }}</h2><ol class="pub-list">
+      {% assign current_year = y %}
+    {% endif %}
+    {% include pub-item.html pub=pub %}
+  {% endif %}
+{% endfor %}
+{% unless current_year == "" %}</ol></section>{% endunless %}
+
+<section class="pub-year-group">
+  <h2 class="pub-year-heading">Under review</h2>
+  <ol class="pub-list">
+    {% for pub in site.data.publications %}{% if pub.status == "review" %}{% include pub-item.html pub=pub %}{% endif %}{% endfor %}
+  </ol>
+</section>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.pub-filter');
+  var cards = document.querySelectorAll('.pub-card');
+  var groups = document.querySelectorAll('.pub-year-group');
+  function apply(filter) {
+    buttons.forEach(function (b) {
+      var on = b.getAttribute('data-filter') === filter;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    cards.forEach(function (c) {
+      c.hidden = !(filter === 'all' || c.getAttribute('data-areas').split('|').indexOf(filter) !== -1);
+    });
+    // Hide year headings with nothing left in them
+    groups.forEach(function (g) {
+      g.hidden = !g.querySelector('.pub-card:not([hidden])');
+    });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-filter')); });
+  });
+  var fromHash = decodeURIComponent(location.hash.slice(1));
+  if (fromHash) buttons.forEach(function (b) { if (b.getAttribute('data-filter') === fromHash) apply(fromHash); });
+})();
+</script>
