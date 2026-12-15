@@ -4,7 +4,7 @@
 #
 # Fields
 #   title, authors, venue, year   required
-#   type      journal | conference | workshop | preprint | thesis | report
+#   type      journal | conference | preprint | thesis | report
 #   status    published | preparation  (preparation = no link yet; shown under "In preparation")
 #   areas     one or more keys from _data/research_areas.yml
 #   link      paper / PDF / DOI / arXiv link (papers with a link go in the main list)
@@ -22,14 +22,6 @@
   areas: [legged]
   link: "https://ieeexplore.ieee.org/document/11697257"
   featured: true
-
-- title: "Risk-Aware Active Perception and Control in Sensing-Constrained Environments"
-  authors: "James Zhu, Thierry Simeon, and Marco Cognetti"
-  venue: "ICRA Workshop on Learning and Representations for Active Perception in Manipulation"
-  year: 2026
-  type: workshop
-  status: published
-  areas: [uncertainty]
 
 - title: "Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents"
   authors: "Farhad Ibrahimzade, James Zhu, and Pinhas Ben-Tzvi"
@@ -49,17 +41,6 @@
   areas: [legged]
   link: "https://arxiv.org/abs/2609.22073"
 
-- title: "Challenges and Opportunities for Autonomous Delivery Robots in Charitable Food Systems"
-  authors: "Swapna Joshi*, James Zhu*, Pedro Reynolds-Cuellar, and Kate Darling"
-  equal: true
-  venue: "Under review at ACM Transactions on Human-Robot Interaction"
-  year: 2026
-  type: journal
-  status: published
-  areas: [society]
-  link: "/assets/pdf/food_pantry.pdf"
-  link_label: "Thesis chapter"
-
 - title: "Robust Sensitivity-Aware Chance-Constrained MPC for Efficient Handling of Multiple Uncertainty Sources"
   authors: "James Zhu, Thierry Simeon, and Marco Cognetti"
   venue: "IEEE Robotics and Automation Letters (RA-L)"
@@ -78,17 +59,6 @@
   status: published
   areas: [legged]
   link: "https://doi.org/10.1109/LRA.2025.3540387"
-
-- title: "Robust RL Navigation via Sensitivity-Aware Observation Augmentation"
-  authors: "James Zhu, Thierry Simeon, and Marco Cognetti"
-  venue: "IROS Workshop on The Art of Robustness: Surviving Failures in Robotics"
-  year: 2025
-  type: workshop
-  status: published
-  areas: [uncertainty]
-  link: "/assets/pdf/2025_IROS_Workshop_Poster.pdf"
-  link_label: "Poster"
-  featured: true
 
 - title: "Delay-Aware Distributed Multi-Robot Motion Planning"
   authors: "Ardalan Tajbakhsh, Augustinos Saravanos, James Zhu, Evangelos A. Theodorou, Lorenz T. Biegler, and Aaron M. Johnson"
@@ -119,15 +89,6 @@
   link: "https://ieeexplore.ieee.org/document/10611641"
   video: "https://www.youtube.com/watch?v=EaUzGOmvvlM"
   featured: true
-
-- title: "Designing Safe Quadrupedal Gaits"
-  authors: "James Zhu, Selvin Garcia Gonzalez, Ardalan Tajbakhsh, and Aaron M. Johnson"
-  venue: "ICRA Workshop on Advancements in Trajectory Optimization and MPC for Legged Systems"
-  year: 2024
-  type: workshop
-  status: published
-  areas: [legged]
-  link: "/assets/pdf/beamwalking.pdf"
 
 - title: "Navigating a Complex World: Improving Robot Outcomes Through Social, Regulatory, and Control Theoretic Approaches"
   authors: "James Zhu"
@@ -169,17 +130,6 @@
   link: "https://ieeexplore.ieee.org/document/9811782"
   video: "https://www.youtube.com/watch?v=oLRKRzsb5uo"
 
-- title: "By Air or by Land: How Locomotion Methods Dictate Drone Ethics"
-  authors: "James Zhu and Aaron M. Johnson"
-  venue: "ICRA Workshop on Addressing Ethical and Technical Challenges in the Development, Use, and Governance of Lethal Autonomous Weapons Systems"
-  year: 2022
-  type: workshop
-  status: published
-  areas: [society]
-  link: "https://www.andrew.cmu.edu/user/amj1/papers/How_Locomotion_Methods_Dictate_Drone_Ethics.pdf"
-  link_label: "Abstract"
-  featured: true
-
 - title: "Design and System Validation of Rassle: A Novel Active Socially Assistive Robot for Elderly with Dementia"
   authors: "Zhaobo K. Zheng, James Zhu, Jing Fan, and Nilanjan Sarkar"
   venue: "IEEE International Symposium on Robot and Human Interactive Communication (RO-MAN)"
@@ -190,6 +140,14 @@
   link: "https://ieeexplore.ieee.org/document/8525819"
 
 # ---------- In preparation (no link yet) ----------
+
+- title: "Challenges and Opportunities for Autonomous Delivery Robots in Charitable Food Systems"
+  authors: "Swapna Joshi*, James Zhu*, Pedro Reynolds-Cuellar, and Kate Darling"
+  equal: true
+  year: 2026
+  type: journal
+  status: preparation
+  areas: [society]
 
 - title: "Development and Experimental Validation of a Novel Quadruped Robot with a Versatile Robotic Tail"
   authors: "Yujiong Liu, Fnu Heman, James Zhu, and Pinhas Ben-Tzvi"
