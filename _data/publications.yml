@@ -4,12 +4,11 @@
 #
 # Fields
 #   title, authors, venue, year   required
-#   type      journal | conference | workshop | thesis | report
-#   status    published | review       (review = under review; shown in its own section)
+#   type      journal | conference | preprint | thesis | report
+#   status    published | preparation  (preparation = no link yet; shown under "In preparation")
 #   areas     one or more keys from _data/research_areas.yml
-#   link      paper / PDF / DOI link (optional)
+#   link      paper / PDF / DOI / arXiv link (papers with a link go in the main list)
 #   video     talk or demo video (optional)
-#   image     thumbnail shown on area pages (optional)
 #   featured  true = highlighted on the Research page for its area
 #   equal     true = first two authors contributed equally (adds a note)
 
@@ -22,16 +21,25 @@
   status: published
   areas: [legged]
   link: "https://ieeexplore.ieee.org/document/11697257"
-  image: "/assets/img/soft_landing.png"
   featured: true
 
-- title: "Risk-Aware Active Perception and Control in Sensing-Constrained Environments"
-  authors: "James Zhu, Thierry Simeon, and Marco Cognetti"
-  venue: "ICRA Workshop on Learning and Representations for Active Perception in Manipulation"
+- title: "Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents"
+  authors: "Farhad Ibrahimzade, James Zhu, and Pinhas Ben-Tzvi"
+  venue: "arXiv preprint arXiv:2612.07807"
   year: 2026
-  type: workshop
+  type: preprint
   status: published
   areas: [uncertainty]
+  link: "https://arxiv.org/abs/2612.07807"
+
+- title: "Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types"
+  authors: "James Zhu, David Ologan, George Ortiz, Thomas Chun Fai Lee, Selvin Garcia Gonzalez, Ardalan Tajbakhsh, Pinhas Ben-Tzvi, and Aaron M. Johnson"
+  venue: "arXiv preprint arXiv:2609.22073"
+  year: 2026
+  type: preprint
+  status: published
+  areas: [legged]
+  link: "https://arxiv.org/abs/2609.22073"
 
 - title: "Robust Sensitivity-Aware Chance-Constrained MPC for Efficient Handling of Multiple Uncertainty Sources"
   authors: "James Zhu, Thierry Simeon, and Marco Cognetti"
@@ -41,7 +49,6 @@
   status: published
   areas: [uncertainty]
   link: "https://ieeexplore.ieee.org/abstract/document/11122655"
-  image: "/assets/img/super_mpc.png"
   featured: true
 
 - title: "Hybrid Iterative Linear Quadratic Estimation: Optimal Estimation for Hybrid Systems"
@@ -53,17 +60,14 @@
   areas: [legged]
   link: "https://doi.org/10.1109/LRA.2025.3540387"
 
-- title: "Robust RL Navigation via Sensitivity-Aware Observation Augmentation"
-  authors: "James Zhu, Thierry Simeon, and Marco Cognetti"
-  venue: "IROS Workshop on The Art of Robustness: Surviving Failures in Robotics"
+- title: "Delay-Aware Distributed Multi-Robot Motion Planning"
+  authors: "Ardalan Tajbakhsh, Augustinos Saravanos, James Zhu, Evangelos A. Theodorou, Lorenz T. Biegler, and Aaron M. Johnson"
+  venue: "arXiv preprint arXiv:2511.18703"
   year: 2025
-  type: workshop
+  type: preprint
   status: published
   areas: [uncertainty]
-  link: "/assets/pdf/2025_IROS_Workshop_Poster.pdf"
-  link_label: "Poster"
-  image: "/assets/img/observation_augmentation.png"
-  featured: true
+  link: "https://arxiv.org/abs/2511.18703"
 
 - title: "Saltation Matrices: The Essential Tool for Linearizing Hybrid Dynamical Systems"
   authors: "Nathan J. Kong, J. Joe Payne, James Zhu, and Aaron M. Johnson"
@@ -72,7 +76,7 @@
   type: journal
   status: published
   areas: [legged]
-  link: "https://arxiv.org/abs/2306.06862"
+  link: "https://ieeexplore.ieee.org/abstract/document/10638633"
   featured: true
 
 - title: "Convergent iLQR for Safe Trajectory Planning and Control of Legged Robots"
@@ -84,18 +88,7 @@
   areas: [legged]
   link: "https://ieeexplore.ieee.org/document/10611641"
   video: "https://www.youtube.com/watch?v=EaUzGOmvvlM"
-  image: "/assets/img/quad_comparison.jpg"
   featured: true
-
-- title: "Designing Safe Quadrupedal Gaits"
-  authors: "James Zhu, Selvin Garcia Gonzalez, Ardalan Tajbakhsh, and Aaron M. Johnson"
-  venue: "ICRA Workshop on Advancements in Trajectory Optimization and MPC for Legged Systems"
-  year: 2024
-  type: workshop
-  status: published
-  areas: [legged]
-  link: "/assets/pdf/beamwalking.pdf"
-  image: "/assets/img/beamwalking.png"
 
 - title: "Navigating a Complex World: Improving Robot Outcomes Through Social, Regulatory, and Control Theoretic Approaches"
   authors: "James Zhu"
@@ -106,7 +99,6 @@
   areas: [legged, society]
   link: "/assets/pdf/James_Zhu_Thesis.pdf"
   link_label: "Thesis"
-  image: "/assets/img/deployment_stack.png"
 
 - title: "Double-Anonymous Review for Robotics"
   authors: "Justin K. Yim, Paul Nadan, James Zhu, Alexandra Stutt, J. Joe Payne, Catherine Pavlov, and Aaron M. Johnson"
@@ -126,7 +118,6 @@
   areas: [society]
   link: "https://ieeexplore.ieee.org/abstract/document/10309428"
   video: "https://www.youtube.com/watch?v=dce7EnUBWqU"
-  image: "/assets/img/delivery_robot.jpg"
   featured: true
 
 - title: "Hybrid Event Shaping to Stabilize Periodic Hybrid Orbits"
@@ -138,19 +129,6 @@
   areas: [legged]
   link: "https://ieeexplore.ieee.org/document/9811782"
   video: "https://www.youtube.com/watch?v=oLRKRzsb5uo"
-  image: "/assets/img/hybrid_event_shaping_icra_2022.jpg"
-
-- title: "By Air or by Land: How Locomotion Methods Dictate Drone Ethics"
-  authors: "James Zhu and Aaron M. Johnson"
-  venue: "ICRA Workshop on Addressing Ethical and Technical Challenges in the Development, Use, and Governance of Lethal Autonomous Weapons Systems"
-  year: 2022
-  type: workshop
-  status: published
-  areas: [society]
-  link: "https://www.andrew.cmu.edu/user/amj1/papers/How_Locomotion_Methods_Dictate_Drone_Ethics.pdf"
-  link_label: "Abstract"
-  image: "/assets/img/roboethics_icra_2022.jpg"
-  featured: true
 
 - title: "Design and System Validation of Rassle: A Novel Active Socially Assistive Robot for Elderly with Dementia"
   authors: "Zhaobo K. Zheng, James Zhu, Jing Fan, and Nilanjan Sarkar"
@@ -159,49 +137,21 @@
   type: conference
   status: published
   areas: [society]
+  link: "https://ieeexplore.ieee.org/document/8525819"
 
-# ---------- Under review ----------
+# ---------- In preparation (no link yet) ----------
 
 - title: "Challenges and Opportunities for Autonomous Delivery Robots in Charitable Food Systems"
   authors: "Swapna Joshi*, James Zhu*, Pedro Reynolds-Cuellar, and Kate Darling"
   equal: true
-  venue: "ACM Transactions on Human-Robot Interaction"
   year: 2026
   type: journal
-  status: review
+  status: preparation
   areas: [society]
-  link: "/assets/pdf/food_pantry.pdf"
-  link_label: "Thesis chapter"
-  image: "/assets/img/delivery.jpg"
-
-- title: "Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types"
-  authors: "James Zhu, David Ologan, George Ortiz, Thomas Chun Fai Lee, Selvin Garcia Gonzalez, Ardalan Tajbakhsh, Pinhas Ben-Tzvi, and Aaron M. Johnson"
-  venue: "IEEE International Conference on Robotics and Automation (ICRA)"
-  year: 2026
-  type: conference
-  status: review
-  areas: [legged]
-
-- title: "Delay-Aware Distributed Multi-Robot Motion Planning"
-  authors: "Ardalan Tajbakhsh, Augustinos Saravanos, James Zhu, Evangelos A. Theodorou, Lorenz T. Biegler, and Aaron M. Johnson"
-  venue: "IEEE International Conference on Robotics and Automation (ICRA)"
-  year: 2026
-  type: conference
-  status: review
-  areas: [uncertainty]
 
 - title: "Development and Experimental Validation of a Novel Quadruped Robot with a Versatile Robotic Tail"
   authors: "Yujiong Liu, Fnu Heman, James Zhu, and Pinhas Ben-Tzvi"
-  venue: "Journal of Mechanisms and Robotics"
   year: 2026
   type: journal
-  status: review
+  status: preparation
   areas: [legged]
-
-- title: "Dynamic Ergodic Sampling for Reconstructing Marine Currents from Pollutant Observations"
-  authors: "Farhad Ibrahimzade, James Zhu, and Pinhas Ben-Tzvi"
-  venue: "Marine AI and Robotics for Innovation and Sustainability"
-  year: 2026
-  type: conference
-  status: review
-  areas: [uncertainty]

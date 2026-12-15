@@ -300,7 +300,7 @@ footer .list-inline-item a:hover .fa-stack { transform: translateY(-2px); }
 .area-image {
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: contain;
+  object-fit: cover;          /* photos fill the frame */
   background: #fff;
   border-radius: 12px;
   border: 2px solid var(--gold);

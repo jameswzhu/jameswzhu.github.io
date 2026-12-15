@@ -25,12 +25,16 @@ layout: page
 {% endfor %}
 {% unless current_year == "" %}</ol></section>{% endunless %}
 
+{% assign has_prep = false %}
+{% for pub in site.data.publications %}{% if pub.status == "preparation" %}{% assign has_prep = true %}{% endif %}{% endfor %}
+{% if has_prep %}
 <section class="pub-year-group">
-  <h2 class="pub-year-heading">Under review</h2>
+  <h2 class="pub-year-heading">In preparation</h2>
   <ol class="pub-list">
-    {% for pub in site.data.publications %}{% if pub.status == "review" %}{% include pub-item.html pub=pub %}{% endif %}{% endfor %}
+    {% for pub in site.data.publications %}{% if pub.status == "preparation" %}{% include pub-item.html pub=pub %}{% endif %}{% endfor %}
   </ol>
 </section>
+{% endif %}
 
 <script>
 (function () {
