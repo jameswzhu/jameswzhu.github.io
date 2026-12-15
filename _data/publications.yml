@@ -4,7 +4,7 @@
 #
 # Fields
 #   title, authors, venue, year   required
-#   type      journal | conference | workshop | thesis | report
+#   type      journal | conference | workshop | preprint | thesis | report
 #   status    published | review       (review = under review; shown in its own section)
 #   areas     one or more keys from _data/research_areas.yml
 #   link      paper / PDF / DOI link (optional)
@@ -30,6 +30,15 @@
   type: workshop
   status: published
   areas: [uncertainty]
+
+- title: "Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents"
+  authors: "Farhad Ibrahimzade, James Zhu, and Pinhas Ben-Tzvi"
+  venue: "arXiv preprint arXiv:2612.07807"
+  year: 2026
+  type: preprint
+  status: published
+  areas: [uncertainty]
+  link: "https://arxiv.org/abs/2612.07807"
 
 - title: "Robust Sensitivity-Aware Chance-Constrained MPC for Efficient Handling of Multiple Uncertainty Sources"
   authors: "James Zhu, Thierry Simeon, and Marco Cognetti"
@@ -61,6 +70,15 @@
   link_label: "Poster"
   featured: true
 
+- title: "Delay-Aware Distributed Multi-Robot Motion Planning"
+  authors: "Ardalan Tajbakhsh, Augustinos Saravanos, James Zhu, Evangelos A. Theodorou, Lorenz T. Biegler, and Aaron M. Johnson"
+  venue: "arXiv preprint arXiv:2511.18703"
+  year: 2025
+  type: preprint
+  status: published
+  areas: [uncertainty]
+  link: "https://arxiv.org/abs/2511.18703"
+
 - title: "Saltation Matrices: The Essential Tool for Linearizing Hybrid Dynamical Systems"
   authors: "Nathan J. Kong, J. Joe Payne, James Zhu, and Aaron M. Johnson"
   venue: "Proceedings of the IEEE"
@@ -68,7 +86,7 @@
   type: journal
   status: published
   areas: [legged]
-  link: "https://arxiv.org/abs/2306.06862"
+  link: "https://ieeexplore.ieee.org/abstract/document/10638633"
   featured: true
 
 - title: "Convergent iLQR for Safe Trajectory Planning and Control of Legged Robots"
@@ -149,6 +167,7 @@
   type: conference
   status: published
   areas: [society]
+  link: "https://ieeexplore.ieee.org/document/8525819"
 
 # ---------- Under review ----------
 
@@ -170,14 +189,7 @@
   type: conference
   status: review
   areas: [legged]
-
-- title: "Delay-Aware Distributed Multi-Robot Motion Planning"
-  authors: "Ardalan Tajbakhsh, Augustinos Saravanos, James Zhu, Evangelos A. Theodorou, Lorenz T. Biegler, and Aaron M. Johnson"
-  venue: "IEEE International Conference on Robotics and Automation (ICRA)"
-  year: 2026
-  type: conference
-  status: review
-  areas: [uncertainty]
+  link: "https://arxiv.org/abs/2609.22073"
 
 - title: "Development and Experimental Validation of a Novel Quadruped Robot with a Versatile Robotic Tail"
   authors: "Yujiong Liu, Fnu Heman, James Zhu, and Pinhas Ben-Tzvi"
@@ -186,11 +198,3 @@
   type: journal
   status: review
   areas: [legged]
-
-- title: "Dynamic Ergodic Sampling for Reconstructing Marine Currents from Pollutant Observations"
-  authors: "Farhad Ibrahimzade, James Zhu, and Pinhas Ben-Tzvi"
-  venue: "Marine AI and Robotics for Innovation and Sustainability"
-  year: 2026
-  type: conference
-  status: review
-  areas: [uncertainty]
