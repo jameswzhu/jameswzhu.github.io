@@ -31,6 +31,7 @@
   status: published
   areas: [uncertainty]
   link: "https://arxiv.org/abs/2612.07807"
+  featured: true
 
 - title: "Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types"
   authors: "James Zhu, David Ologan, George Ortiz, Thomas Chun Fai Lee, Selvin Garcia Gonzalez, Ardalan Tajbakhsh, Pinhas Ben-Tzvi, and Aaron M. Johnson"
@@ -68,6 +69,7 @@
   status: published
   areas: [uncertainty]
   link: "https://arxiv.org/abs/2511.18703"
+  featured: true
 
 - title: "Saltation Matrices: The Essential Tool for Linearizing Hybrid Dynamical Systems"
   authors: "Nathan J. Kong, J. Joe Payne, James Zhu, and Aaron M. Johnson"
@@ -108,6 +110,7 @@
   status: published
   areas: [society]
   link: "https://arxiv.org/abs/2406.10059"
+  featured: true
 
 - title: "Grounding Robot Navigation in Self-Defense Law"
   authors: "James Zhu, Anoushka Shrivastava, and Aaron M. Johnson"
@@ -138,6 +141,7 @@
   status: published
   areas: [society]
   link: "https://ieeexplore.ieee.org/document/8525819"
+  featured: true
 
 # ---------- In preparation (no link yet) ----------
 
