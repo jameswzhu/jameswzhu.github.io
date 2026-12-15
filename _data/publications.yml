@@ -9,7 +9,6 @@
 #   areas     one or more keys from _data/research_areas.yml
 #   link      paper / PDF / DOI link (optional)
 #   video     talk or demo video (optional)
-#   image     thumbnail shown on area pages (optional)
 #   featured  true = highlighted on the Research page for its area
 #   equal     true = first two authors contributed equally (adds a note)
 
@@ -22,7 +21,6 @@
   status: published
   areas: [legged]
   link: "https://ieeexplore.ieee.org/document/11697257"
-  image: "/assets/img/soft_landing.png"
   featured: true
 
 - title: "Risk-Aware Active Perception and Control in Sensing-Constrained Environments"
@@ -41,7 +39,6 @@
   status: published
   areas: [uncertainty]
   link: "https://ieeexplore.ieee.org/abstract/document/11122655"
-  image: "/assets/img/super_mpc.png"
   featured: true
 
 - title: "Hybrid Iterative Linear Quadratic Estimation: Optimal Estimation for Hybrid Systems"
@@ -62,7 +59,6 @@
   areas: [uncertainty]
   link: "/assets/pdf/2025_IROS_Workshop_Poster.pdf"
   link_label: "Poster"
-  image: "/assets/img/observation_augmentation.png"
   featured: true
 
 - title: "Saltation Matrices: The Essential Tool for Linearizing Hybrid Dynamical Systems"
@@ -84,7 +80,6 @@
   areas: [legged]
   link: "https://ieeexplore.ieee.org/document/10611641"
   video: "https://www.youtube.com/watch?v=EaUzGOmvvlM"
-  image: "/assets/img/quad_comparison.jpg"
   featured: true
 
 - title: "Designing Safe Quadrupedal Gaits"
@@ -95,7 +90,6 @@
   status: published
   areas: [legged]
   link: "/assets/pdf/beamwalking.pdf"
-  image: "/assets/img/beamwalking.png"
 
 - title: "Navigating a Complex World: Improving Robot Outcomes Through Social, Regulatory, and Control Theoretic Approaches"
   authors: "James Zhu"
@@ -106,7 +100,6 @@
   areas: [legged, society]
   link: "/assets/pdf/James_Zhu_Thesis.pdf"
   link_label: "Thesis"
-  image: "/assets/img/deployment_stack.png"
 
 - title: "Double-Anonymous Review for Robotics"
   authors: "Justin K. Yim, Paul Nadan, James Zhu, Alexandra Stutt, J. Joe Payne, Catherine Pavlov, and Aaron M. Johnson"
@@ -126,7 +119,6 @@
   areas: [society]
   link: "https://ieeexplore.ieee.org/abstract/document/10309428"
   video: "https://www.youtube.com/watch?v=dce7EnUBWqU"
-  image: "/assets/img/delivery_robot.jpg"
   featured: true
 
 - title: "Hybrid Event Shaping to Stabilize Periodic Hybrid Orbits"
@@ -138,7 +130,6 @@
   areas: [legged]
   link: "https://ieeexplore.ieee.org/document/9811782"
   video: "https://www.youtube.com/watch?v=oLRKRzsb5uo"
-  image: "/assets/img/hybrid_event_shaping_icra_2022.jpg"
 
 - title: "By Air or by Land: How Locomotion Methods Dictate Drone Ethics"
   authors: "James Zhu and Aaron M. Johnson"
@@ -149,7 +140,6 @@
   areas: [society]
   link: "https://www.andrew.cmu.edu/user/amj1/papers/How_Locomotion_Methods_Dictate_Drone_Ethics.pdf"
   link_label: "Abstract"
-  image: "/assets/img/roboethics_icra_2022.jpg"
   featured: true
 
 - title: "Design and System Validation of Rassle: A Novel Active Socially Assistive Robot for Elderly with Dementia"
@@ -172,7 +162,6 @@
   areas: [society]
   link: "/assets/pdf/food_pantry.pdf"
   link_label: "Thesis chapter"
-  image: "/assets/img/delivery.jpg"
 
 - title: "Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types"
   authors: "James Zhu, David Ologan, George Ortiz, Thomas Chun Fai Lee, Selvin Garcia Gonzalez, Ardalan Tajbakhsh, Pinhas Ben-Tzvi, and Aaron M. Johnson"
