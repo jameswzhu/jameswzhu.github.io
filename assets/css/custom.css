@@ -44,23 +44,23 @@ a { text-underline-offset: 2px; }
   font-size: 1rem;
   font-weight: 600;
   line-height: 1.2;
-  color: var(--cream);
-  background: var(--coral-text);
+  color: var(--coral-text);
+  background: transparent;
   border: 2px solid var(--coral-text);
   border-radius: 999px;
   text-decoration: none;
-  transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  transition: background 0.15s ease, color 0.15s ease;
 }
-.button:hover, .button:focus, .blog-post a.button:hover {
+/* One button style site-wide: red outline, red fill on hover / when selected */
+.button:hover, .button:focus,
+.blog-post a.button:hover,
+.pub-filter:hover, .pub-filter.is-active,
+.area-jump a:hover, .area-jump a:focus,
+.pub-link:hover, .pub-link:focus {
   color: var(--cream);
-  background: var(--purple-deep);
-  border-color: var(--purple-deep);
+  background: var(--coral-text);
+  border-color: var(--coral-text);
   text-decoration: none;
-  transform: translateY(-1px);
-}
-.button-outline, .blog-post a.button-outline {
-  background: transparent;
-  color: var(--coral-text);
 }
 .blog-post h2 { font-size: 1.5rem; margin-top: 2rem; }
 
@@ -114,14 +114,12 @@ a { text-underline-offset: 2px; }
   font-weight: 600;
   padding: 0.35rem 0.9rem;
   border-radius: 999px;
-  border: 1.5px solid var(--purple);
+  border: 1.5px solid var(--coral-text);
   background: transparent;
-  color: var(--purple-deep);
+  color: var(--coral-text);
   cursor: pointer;
   transition: background 0.15s ease, color 0.15s ease;
 }
-.pub-filter:hover { background: rgba(116, 94, 237, 0.08); }
-.pub-filter.is-active { background: var(--purple); color: var(--cream); }
 .pub-count {
   display: inline-block;
   margin-left: 0.25rem;
@@ -130,7 +128,7 @@ a { text-underline-offset: 2px; }
   background: rgba(255, 255, 255, 0.25);
   font-size: 0.8rem;
 }
-.pub-filter:not(.is-active) .pub-count { background: rgba(116, 94, 237, 0.12); }
+.pub-filter:not(.is-active):not(:hover) .pub-count { background: rgba(194, 69, 46, 0.12); }
 
 .pub-list { list-style: none; padding: 0; margin: 0; }
 .pub-card {
@@ -194,8 +192,8 @@ a { text-underline-offset: 2px; }
   border: 1.5px solid var(--coral-text);
   color: var(--coral-text);
   text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
 }
-.pub-link:hover { background: var(--coral-text); color: var(--cream); text-decoration: none; }
 .pub-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.55rem; }
 .pub-tag {
   font-size: 0.8rem;
@@ -281,11 +279,11 @@ footer .list-inline-item a:hover .fa-stack { transform: translateY(-2px); }
   font-weight: 600;
   padding: 0.35rem 0.9rem;
   border-radius: 999px;
-  border: 1.5px solid var(--purple);
-  color: var(--purple-deep);
+  border: 1.5px solid var(--coral-text);
+  color: var(--coral-text);
   text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
 }
-.area-jump a:hover { background: var(--purple); color: var(--cream); }
 
 .area {
   padding: 2rem 0 1.5rem;
