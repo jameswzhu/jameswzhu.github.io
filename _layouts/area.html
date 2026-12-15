@@ -22,13 +22,13 @@ layout: page
   {% endfor %}
 </ol>
 
-{% assign has_review = false %}
-{% for pub in site.data.publications %}{% if pub.status == "review" and pub.areas contains area.key %}{% assign has_review = true %}{% endif %}{% endfor %}
-{% if has_review %}
-<h2 class="pubs-heading">Under review</h2>
+{% assign has_prep = false %}
+{% for pub in site.data.publications %}{% if pub.status == "preparation" and pub.areas contains area.key %}{% assign has_prep = true %}{% endif %}{% endfor %}
+{% if has_prep %}
+<h2 class="pubs-heading">In preparation</h2>
 <ol class="pub-list">
   {% for pub in site.data.publications %}
-    {% if pub.status == "review" and pub.areas contains area.key %}
+    {% if pub.status == "preparation" and pub.areas contains area.key %}
       {% include pub-item.html pub=pub %}
     {% endif %}
   {% endfor %}

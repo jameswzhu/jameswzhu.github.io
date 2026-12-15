@@ -13,8 +13,8 @@
   <div class="pub-body">
     <div class="pub-venue">
       <span class="pub-year">{{ pub.year }}</span>
-      {% if pub.status == "review" %}<span class="pub-status">Under review</span>{% endif %}
-      <span class="pub-venue-name">{{ pub.venue }}</span>
+      {% if pub.status == "preparation" %}<span class="pub-status">In preparation</span>{% endif %}
+      {% if pub.venue %}<span class="pub-venue-name">{{ pub.venue }}</span>{% endif %}
     </div>
     <h3 class="pub-title">{% if main_link != "" %}<a href="{{ main_link }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
     <p class="pub-authors">{{ pub.authors | replace: "James Zhu", "<strong>James Zhu</strong>" }}{% if pub.equal %} <span class="pub-note">(*equal contribution)</span>{% endif %}</p>

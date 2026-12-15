@@ -5,7 +5,7 @@
 - key: legged
   title: "Legged Robots and Hybrid Systems"
   page: "/research/legged"
-  image: "/assets/img/soft_landing.png"
+  image: "/assets/img/area-legged.jpg"
   summary: >-
     Walking and running robots make and break contact with the ground, so their dynamics jump at every
     footstep. I develop tools that account for these jumps directly, from saltation matrices and hybrid
@@ -15,7 +15,7 @@
 - key: uncertainty
   title: "Robust Control and Learning Under Uncertainty"
   page: "/research/uncertainty"
-  image: "/assets/img/super_mpc.png"
+  image: "/assets/img/area-uncertainty.jpg"
   summary: >-
     Real robots never see exactly the model they were designed with. I use sensitivity analysis to predict how
     uncertainty in dynamics, sensing, and parameters will spread through a robot's behavior, then build that
@@ -25,7 +25,7 @@
 - key: society
   title: "Robots in Society"
   page: "/research/society"
-  image: "/assets/img/delivery_robot.jpg"
+  image: "/assets/img/area-society.jpg"
   summary: >-
     Robots deployed in public spaces have to fit the laws, infrastructure, and communities around them. I study
     how legal frameworks such as self-defense law, ethical considerations, and the needs of community

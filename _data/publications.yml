@@ -5,9 +5,9 @@
 # Fields
 #   title, authors, venue, year   required
 #   type      journal | conference | workshop | preprint | thesis | report
-#   status    published | review       (review = under review; shown in its own section)
+#   status    published | preparation  (preparation = no link yet; shown under "In preparation")
 #   areas     one or more keys from _data/research_areas.yml
-#   link      paper / PDF / DOI link (optional)
+#   link      paper / PDF / DOI / arXiv link (papers with a link go in the main list)
 #   video     talk or demo video (optional)
 #   featured  true = highlighted on the Research page for its area
 #   equal     true = first two authors contributed equally (adds a note)
@@ -39,6 +39,26 @@
   status: published
   areas: [uncertainty]
   link: "https://arxiv.org/abs/2612.07807"
+
+- title: "Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types"
+  authors: "James Zhu, David Ologan, George Ortiz, Thomas Chun Fai Lee, Selvin Garcia Gonzalez, Ardalan Tajbakhsh, Pinhas Ben-Tzvi, and Aaron M. Johnson"
+  venue: "arXiv preprint arXiv:2609.22073"
+  year: 2026
+  type: preprint
+  status: published
+  areas: [legged]
+  link: "https://arxiv.org/abs/2609.22073"
+
+- title: "Challenges and Opportunities for Autonomous Delivery Robots in Charitable Food Systems"
+  authors: "Swapna Joshi*, James Zhu*, Pedro Reynolds-Cuellar, and Kate Darling"
+  equal: true
+  venue: "Under review at ACM Transactions on Human-Robot Interaction"
+  year: 2026
+  type: journal
+  status: published
+  areas: [society]
+  link: "/assets/pdf/food_pantry.pdf"
+  link_label: "Thesis chapter"
 
 - title: "Robust Sensitivity-Aware Chance-Constrained MPC for Efficient Handling of Multiple Uncertainty Sources"
   authors: "James Zhu, Thierry Simeon, and Marco Cognetti"
@@ -169,32 +189,11 @@
   areas: [society]
   link: "https://ieeexplore.ieee.org/document/8525819"
 
-# ---------- Under review ----------
-
-- title: "Challenges and Opportunities for Autonomous Delivery Robots in Charitable Food Systems"
-  authors: "Swapna Joshi*, James Zhu*, Pedro Reynolds-Cuellar, and Kate Darling"
-  equal: true
-  venue: "ACM Transactions on Human-Robot Interaction"
-  year: 2026
-  type: journal
-  status: review
-  areas: [society]
-  link: "/assets/pdf/food_pantry.pdf"
-  link_label: "Thesis chapter"
-
-- title: "Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types"
-  authors: "James Zhu, David Ologan, George Ortiz, Thomas Chun Fai Lee, Selvin Garcia Gonzalez, Ardalan Tajbakhsh, Pinhas Ben-Tzvi, and Aaron M. Johnson"
-  venue: "IEEE International Conference on Robotics and Automation (ICRA)"
-  year: 2026
-  type: conference
-  status: review
-  areas: [legged]
-  link: "https://arxiv.org/abs/2609.22073"
+# ---------- In preparation (no link yet) ----------
 
 - title: "Development and Experimental Validation of a Novel Quadruped Robot with a Versatile Robotic Tail"
   authors: "Yujiong Liu, Fnu Heman, James Zhu, and Pinhas Ben-Tzvi"
-  venue: "Journal of Mechanisms and Robotics"
   year: 2026
   type: journal
-  status: review
+  status: preparation
   areas: [legged]
