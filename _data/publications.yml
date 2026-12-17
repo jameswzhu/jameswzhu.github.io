@@ -159,3 +159,39 @@
   type: journal
   status: preparation
   areas: [legged]
+
+- title: "Sensitivity-Aware Margin Conditioning for Learned Robot Control Under Uncertainty"
+  authors: "James Zhu, Thierry Simeon, and Marco Cognetti"
+  year: 2026
+  status: preparation
+  areas: [uncertainty]
+
+- title: "PAUSE: Detecting and Clarifying Mode Instability in Flow-Matching Robot Policies"
+  authors: "James Zhu, Ahmed Ahmed, Fnu Heman, Willie McClinton, Ahmed Qureshi, and Pinhas Ben-Tzvi"
+  year: 2026
+  status: preparation
+  areas: [uncertainty]
+
+- title: "Beyond Single Outcomes: Scalable Multi-Modal Motion Planning in Dynamic Multi-Agent Environments"
+  authors: "Ardalan Tajbakhsh, Siddharth H. Nair, David Ologan, James Zhu, Amey Sheth, Lorenz T. Biegler, and Aaron M. Johnson"
+  year: 2026
+  status: preparation
+  areas: [uncertainty]
+
+- title: "Real-Time Multi-Modal Tail Control for Robust Quadruped Locomotion"
+  authors: "Fnu Heman, Miloni Modi, Farhad Ibrahimzade, James Zhu, and Pinhas Ben-Tzvi"
+  year: 2026
+  status: preparation
+  areas: [legged]
+
+- title: "“Will Robots Take Over the World? Not Those Robots:” Student Newspapers as an Archival Data Source for Understanding Local Robot Deployments"
+  authors: "James Zhu and Anastasia K. Ostrowski"
+  year: 2026
+  status: preparation
+  areas: [society]
+
+- title: "Drivers of Technology and Infrastructure Design: Reflections from a Long-Term Public Robot Implementation"
+  authors: "James Zhu and Anastasia K. Ostrowski"
+  year: 2026
+  status: preparation
+  areas: [society]
