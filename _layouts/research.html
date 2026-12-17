@@ -14,7 +14,7 @@ layout: page
 
 {% for area in site.data.research_areas %}
 {% assign area_count = 0 %}
-{% for pub in pubs %}{% if pub.status == "published" and pub.areas contains area.key %}{% assign area_count = area_count | plus: 1 %}{% endif %}{% endfor %}
+{% for pub in pubs %}{% if pub.areas contains area.key %}{% assign area_count = area_count | plus: 1 %}{% endif %}{% endfor %}
 <section class="area" id="{{ area.key }}">
   <div class="area-head">
     <img class="area-image" src="{{ area.image | relative_url }}" alt="" loading="lazy">
