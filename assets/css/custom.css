@@ -46,6 +46,11 @@ a { text-underline-offset: 2px; }
   background-color: var(--purple-deep);
 }
 .navbar-custom .navbar-brand { border-radius: 8px; padding-left: 0.5rem; padding-right: 0.5rem; transition: background-color 0.15s ease; }
+/* The theme drops the right padding on the last link (Percy), which made its
+   underline and hover background lopsided. Give it the same padding as the others. */
+@media (min-width: 1200px) {
+  .navbar-expand-xl .navbar-nav .nav-item:not(.dropdown):last-child .nav-link { padding-right: 0.9375rem; }
+}
 
 /* ---------- Buttons (used across posts and the home page) ---------- */
 .button, .blog-post a.button {
