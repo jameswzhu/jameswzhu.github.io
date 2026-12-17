@@ -1,0 +1,102 @@
+# Keeps the website CV in sync with the Overleaf CV.
+#
+# Overleaf (GitHub Sync) -> the CV repository below -> this job:
+#   1. checks whether the CV repository has a new commit (hourly, or on demand)
+#   2. compiles the PDF with LaTeX
+#   3. converts the LaTeX into _data/cv.yml for the CV page
+#   4. commits the PDF and data to this site, which republishes it
+#
+# Run it right away: Actions tab -> "Update CV from Overleaf" -> Run workflow.
+
+name: Update CV from Overleaf
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"   # every hour
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: update-cv
+
+env:
+  CV_REPO: jameswzhu/cv       # the repository Overleaf syncs the CV to
+  CV_FILE: resume_mix.tex     # main LaTeX file in that repository
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the website
+        uses: actions/checkout@v4
+
+      - name: Find the CV repository
+        id: find
+        env:
+          TOKEN: ${{ secrets.CV_REPO_TOKEN || github.token }}
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $TOKEN" "https://api.github.com/repos/$CV_REPO")
+          if [ "$code" = "200" ]; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Can't reach $CV_REPO yet (HTTP $code). If it's private, add a CV_REPO_TOKEN secret. Nothing to do."
+          fi
+
+      - name: Check out the CV
+        if: steps.find.outputs.found == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.CV_REPO }}
+          path: cv-source
+          token: ${{ secrets.CV_REPO_TOKEN || github.token }}
+
+      - name: Has the CV changed?
+        id: check
+        if: steps.find.outputs.found == 'true'
+        run: |
+          sha=$(git -C cv-source rev-parse HEAD)
+          old=$(cat .cv-source-commit 2>/dev/null || echo none)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "date=$(git -C cv-source log -1 --format=%cs)" >> "$GITHUB_OUTPUT"
+          if [ "$sha" != "$old" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "CV unchanged since $old; nothing to do."
+          fi
+
+      - name: Compile the PDF
+        if: steps.check.outputs.changed == 'true'
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: ${{ env.CV_FILE }}
+          working_directory: cv-source
+
+      - name: Update the CV page and PDF
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 scripts/cv_to_yaml.py "cv-source/$CV_FILE" _data/cv.yml --updated "${{ steps.check.outputs.date }}"
+          cp "cv-source/${CV_FILE%.tex}.pdf" assets/pdf/James_Zhu_CV.pdf
+          echo "${{ steps.check.outputs.sha }}" > .cv-source-commit
+
+      - name: Publish
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/cv.yml .cv-source-commit assets/pdf/James_Zhu_CV.pdf
+          if git diff --cached --quiet; then
+            echo "Nothing changed on the site."
+            exit 0
+          fi
+          sha="${{ steps.check.outputs.sha }}"
+          git commit -m "Update CV from Overleaf (${sha:0:7})"
+          git push
+          # Commits made by this job don't always start a Pages build on their own
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || true
