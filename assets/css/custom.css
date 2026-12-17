@@ -386,3 +386,41 @@ footer .fa-stack .fa-inverse { color: var(--purple); }   /* purple icon inside t
 .notfound { text-align: center; }
 .notfound p { margin-left: auto; margin-right: auto; }
 .notfound-links { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 1rem; }
+
+/* ---------- CV page ---------- */
+.cv-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+.cv-updated { color: var(--muted); font-size: 0.95rem; }
+.cv-jump { justify-content: center; margin-bottom: 1rem; }
+.cv-section {
+  border-top: 2px solid var(--gold);
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  scroll-margin-top: 90px;
+}
+.cv-section-title { font-size: 1.6rem; margin: 0 0 0.75rem; }
+.cv-list { list-style: none; padding: 0; margin: 0 0 1rem; }
+.cv-entry {
+  display: grid;
+  grid-template-columns: 12rem 1fr;
+  column-gap: 1.25rem;
+  padding: 0.55rem 0;
+  line-height: 1.45;
+}
+.cv-entry + .cv-entry { border-top: 1px solid rgba(148, 112, 15, 0.18); }
+.cv-entry-nodate { grid-template-columns: 1fr; }
+.cv-date { color: var(--muted); font-size: 0.95rem; padding-top: 0.1rem; }
+.cv-title { font-weight: 700; }
+.cv-sub { color: var(--ink); }
+.cv-note { color: var(--muted); font-size: 0.95rem; }
+.cv-note em, .cv-sub em { font-style: italic; }
+@media (max-width: 575px) {
+  .cv-entry { grid-template-columns: 1fr; }
+  .cv-date { font-size: 0.85rem; }
+}

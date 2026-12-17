@@ -14,7 +14,7 @@ author: James Zhu
 # --- List of links in the navigation bar --- #
 
 navbar-links:
-  CV: "assets/pdf/James_Zhu_CV.pdf"
+  CV: "cv"
   Research: "research"
   Publications: "publications"
   Teaching: "teaching"
@@ -252,6 +252,7 @@ exclude:
   - README.md
   - screenshot.png
   - docs/
+  - scripts/
 
 plugins:
   - jekyll-paginate
