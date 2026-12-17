@@ -1,0 +1,300 @@
+# Generated from the Overleaf CV by scripts/cv_to_yaml.py.
+# Do not edit by hand: changes are overwritten the next time the CV syncs.
+updated: '2026-12-16'
+sections:
+- title: Education
+  id: education
+  groups:
+  - title: ''
+    entries:
+    - date: September 2024
+      title: Carnegie Mellon University
+      subtitle: PhD, Mechanical Engineering
+      note: 'Thesis: Navigating a Complex World: Improving Robot Outcomes Through Social, Regulatory, and Control Theoretic Approaches'
+    - date: December 2022
+      title: Carnegie Mellon University
+      subtitle: MS, Mechanical Engineering
+    - date: May 2020
+      title: Vanderbilt University
+      subtitle: BE, Mechanical Engineering and Mathematics
+      note: Cum Laude
+- title: Experience
+  id: experience
+  groups:
+  - title: Professional
+    entries:
+    - date: July 2026 – Current
+      title: University of Miami
+      subtitle: Postdoctoral Associate
+      location: Miami, Florida
+      note: 'Supervisor: Pinhas Ben-Tzvi'
+    - date: January 2025 – July 2026
+      title: French National Center for Scientific Research
+      subtitle: Postdoctoral Researcher
+      location: Toulouse, France
+      note: 'Supervisors: Thierry Simeon &amp; Marco Cognetti'
+    - date: May 2020 – September 2024
+      title: Carnegie Mellon University
+      subtitle: Graduate Research Assistant
+      location: Pittsburgh, Pennsylvania
+      note: 'Advisor: Aaron Johnson'
+    - date: January 2024 – June 2024
+      title: The Robotics &amp; AI Institute
+      subtitle: Robots, Ethics, &amp; Society Research Intern
+      location: Boston, Massachusetts
+      note: 'Supervisor: Kate Darling'
+    - date: September 2017 – May 2020
+      title: Vanderbilt University
+      subtitle: Undergraduate Research Assistant
+      location: Nashville,Tennessee
+      note: 'Advisors: Nilanjan Sarkar &amp; Robert Webster'
+    - date: May 2019 – July 2019
+      title: Jet Propulsion Laboratory
+      subtitle: High Contrast Imaging Intern
+      location: Pasadena, California
+      note: 'Supervisor: Stuart Shaklan'
+    - date: May 2018 – August 2018
+      title: AT&amp;T
+      subtitle: Engineering and Operations Intern
+      location: Atlanta, Georgia
+  - title: Additional Experience
+    entries:
+    - date: September 2026 – Present
+      title: 'Adult Volunteer: Zoo Miami'
+    - date: February 2024
+      title: 'Ordained Minister: American Marriage Ministries'
+    - date: February 2023 – December 2023
+      title: 'Co-Founder &amp; Chief Flavor Architect: Cup of Wontons'
+      note: Featured in 2024 <a href="https://engineering.cmu.edu/news-events/news/2024/12/26-cup-of-wontons.html">CMU Engineering Magazine article</a>
+    - date: December 2022 – December 2023
+      title: 'Equity Researcher: Equitable and Just Greater Pittsburgh'
+    - date: Fall 2020 – Fall 2022
+      title: 'Organizer: Gwen''s Girls Robotics Outreach Program'
+      note: Featured in 2023 <a href="https://engineering.cmu.edu/news-events/news/2023/01/24-gwens-girls.html">CMU Engineering Magazine article</a>
+    - date: January 2021 – May 2022
+      title: 'Co-Chair: CMU Mechanical Engineering Department Outreach Subcommittee'
+    - date: August 2020 – May 2021
+      title: 'Student Mentor: CMU Tartan Scholars Program'
+    - date: June 2017 – January 2018
+      title: 'Attraction Operations Specialist: EnterTRAINment Junction'
+    - date: January 2017 – May 2017
+      title: 'Adult Literacy Program Volunteer: Nashville Public Library'
+- title: Teaching
+  id: teaching
+  groups:
+  - title: ''
+    entries:
+    - date: Spring 2027
+      title: 'Co-Instructor: Trustworthy AI'
+    - date: Fall 2026
+      title: 'Co-Instructor: Robotics and Intelligent Systems'
+    - date: September 2022 – December 2023
+      title: 'Teaching Consultant Fellow: CMU Eberly Center for Teaching Excellence'
+    - date: September 2023
+      title: 'Advisory Board Member: CMU Teaching &amp; Learning Summit'
+    - date: Spring 2022 and Spring 2023
+      title: 'Teaching Assistant: Dynamics'
+    - date: Spring 2019
+      title: 'Teaching Assistant: Intro to Robotics'
+    - date: Spring 2019
+      title: 'Teaching Assistant: Probability and Statistical Inference'
+- title: Certifications &amp; Training
+  id: certifications-training
+  groups:
+  - title: ''
+    entries:
+    - date: June 2025
+      title: Summer Institutes in Computational Social Science Program
+    - date: April 2023
+      title: Inclusive STEM Teaching Certificate
+    - date: December 2022
+      title: Tech Stewardship Practice Program Certificate
+- title: Languages
+  id: languages
+  groups:
+  - title: ''
+    entries:
+    - title: 'English: Native'
+    - title: 'French: Advanced (C2) – TCF Tout Public Certified'
+    - title: 'Mandarin Chinese: Heritage'
+    - title: 'Spanish: Beginner'
+- title: Publications
+  id: publications
+  groups:
+  - title: Journal Papers
+    entries:
+    - title: Robust Sensitivity-Aware Chance-Constrained MPC for Efficient Handling of Multiple Uncertainty Sources
+      subtitle: <strong>James Zhu</strong>, Thierry Simeon, and Marco Cognetti
+      note: 2025 IEEE Robotics and Automation Letters
+    - title: 'Hybrid Iterative Linear Quadratic Estimation: Optimal Estimation for Hybrid Systems'
+      subtitle: J Joe Payne, <strong>James Zhu</strong>, Nathan J Kong, and Aaron M Johnson
+      note: 2025 IEEE Robotics and Automation Letters
+    - title: 'Saltation Matrices: The Essential Tool for Linearizing Hybrid Dynamical Systems'
+      subtitle: Nathan J Kong, J Joe Payne, <strong>James Zhu</strong>, and Aaron M Johnson
+      note: 2024 Proceedings of the IEEE
+  - title: Conference Papers
+    entries:
+    - title: Contact-Robust Trajectory Planning via Parametric Sensitivity Analysis for Hybrid Robotic Systems
+      subtitle: Tommaso Belvedere<sup>*</sup>, <strong>James Zhu<sup>*</sup></strong>, Marco Cognetti, and Paolo Robuffo Giordano
+      note: 2026 IEEE International Conference on Robotics and Automation
+    - title: Convergent iLQR for Safe Trajectory Planning and Control of Legged Robots
+      subtitle: <strong>James Zhu</strong>, J Joe Payne, and Aaron M Johnson
+      note: 2024 IEEE International Conference on Robotics and Automation
+    - title: Grounding Robot Navigation in Self-Defense Law
+      subtitle: <strong>James Zhu</strong>, Anoushka Shrivastava, and Aaron M Johnson
+      note: 2023 IEEE International Conference on Robot and Human Interactive Communication
+    - title: Hybrid Event Shaping to Stabilize Periodic Hybrid Orbits
+      subtitle: <strong>James Zhu</strong>, Nathan J Kong, George Council, and Aaron M Johnson
+      note: 2022 IEEE International Conference on Robotics and Automation
+    - title: 'Design and System Validation of Rassle: A Novel Active Social Assistive Robot with a User Interface for Elderly with Dementia'
+      subtitle: Zhaobo K Zheng, <strong>James Zhu</strong>, Jing Fan, and Nilanjan Sarkar
+      note: 2018 IEEE International Symposium on Robot and Human Interactive Communication
+  - title: Under Review
+    entries:
+    - title: Challenges and Opportunities for Autonomous Delivery Robots in Charitable Food Systems
+      subtitle: Swapna Joshi<sup>*</sup>, <strong>James Zhu<sup>*</sup></strong>, Pedro Reynolds-Cuellar and Kate Darling
+      note: 'Under Review: ACM Transactions on Human-Robot Interaction'
+    - title: Delay-Aware Distributed Multi-Robot Motion Planning
+      subtitle: Ardalan Tajbakhsh, Augustinos Saravanos, <strong>James Zhu</strong>, Evangelos A Theodorou, Lorenz T Biegler, and Aaron M Johnson
+      note: 'Under Review: IEEE International Conference on Robotics and Automation'
+    - title: Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types
+      subtitle: <strong>James Zhu</strong>, David Ologan, George Ortiz, Thomas Chun Fai Lee, Selvin Garcia Gonzalez, Ardalan Tajbakhsh, Pinhas Ben-Tzvi, and Aaron M Johnson
+      note: 'Under Review: IEEE International Conference on Robotics and Automation'
+    - title: Dynamic Ergodic Sampling for Reconstructing Marine Currents from Pollutant Observations
+      subtitle: Farhad Ibrahimzade, <strong>James Zhu</strong>, and Pinhas Ben-Tzvi
+      note: 'Under Review: Marine AI and Robotics for Innovation and Sustainability: Advancing Intelligence to Preserve Marine Biodiversity'
+    - title: Development and Experimental Validation of a Novel Quadruped Robot with a Versatile Robotic Tail
+      subtitle: Yujiong Liu, Fnu Heman, <strong>James Zhu</strong>, and Pinhas Ben-Tzvi
+      note: 'Under Review: Journal of Mechanisms and Robotics'
+  - title: In Preparation
+    entries:
+    - title: “Will Robots Take Over the World? Not Those Robots:” Student Newspapers as an Archival Data Source for Understanding Local Robot Deployments
+      subtitle: <strong>James Zhu</strong> and Anastasia K Ostrowski
+      note: In Preparation
+    - title: Sensitivity-Aware Margin Conditioning for Learned Robot Control Under Uncertainty
+      subtitle: <strong>James Zhu</strong>, Thierry Simeon, and Marco Cognetti
+      note: In Preparation
+    - title: 'Beyond Single Outcomes: Scalable Multi-Modal Motion Planning in Dynamic Multi-Agent Environments'
+      subtitle: Ardalan Tajbakhsh, Siddharth H Nair, David Ologan, <strong>James Zhu</strong>, Amey Sheth, Lorenz T Biegler, and Aaron M Johnson
+      note: In Preparation
+    - title: 'Drivers of Technology and Infrastructure Design: Reflections from a Long-Term Public Robot Implementation'
+      subtitle: <strong>James Zhu</strong> and Anastasia K Ostrowski
+      note: In Preparation
+    - title: Real-Time Multi-Modal Tail Control for Robust Quadruped Locomotion
+      subtitle: Fnu Heman, Miloni Modi, Farhad Ibrahimzade, <strong>James Zhu</strong> and Pinhas Ben-Tzvi
+      note: In Preparation
+    - title: 'PAUSE: Detecting and Clarifying Mode Instability in Flow-Matching Robot Policies'
+      subtitle: <strong>James Zhu</strong>, Ahmed Ahmed, Fnu Heman, Willie McClinton, Ahmed Qureshi, and Pinhas Ben-Tzvi
+      note: In Preparation
+  - title: Other Papers
+    entries:
+    - title: Risk-Aware Active Perception and Control in Sensing-Constrained Environments
+      subtitle: <strong>James Zhu</strong>, Thierry Simeon, and Marco Cognetti
+      note: 2026 ICRA Workshop on Learning and Representations for Active Perception in Manipulation
+    - title: Double-Anonymous Review for Robotics
+      subtitle: Justin K Yim, Paul Nadan, <strong>James Zhu</strong>, Alexandra Stutt, J Joe Payne, Catherine Pavlov, Aaron M Johnson
+      note: '2024 Technical Report: arXiv:2406.10059'
+    - title: 'By Air or by Land: How Locomotion Methods Dictate Drone Ethics'
+      subtitle: <strong>James Zhu</strong> and Aaron M Johnson
+      note: 2022 ICRA Workshop on Addressing Ethical and Technical Challenges in the Development, Use and Governance of Lethal Autonomous Weapons Systems
+- title: Conferences, Workshops, &amp; Seminars
+  id: conferences-workshops-seminars
+  groups:
+  - title: Presentations
+    entries:
+    - date: October 2026
+      title: Generalizing Robots to the Real World
+      subtitle: University of Miami Electrical and Computer Engineering Department Seminar
+      note: Invited Talk
+    - date: October 2026
+      title: Generalizing Robots to the Real World
+      subtitle: Georgia Tech Robot Danger Lab Seminar
+      note: Invited Talk
+    - date: October 2026
+      title: Generalizing Robots to the Real World
+      subtitle: University of Florida Human-Centered Computing Seminar
+      note: Invited Talk
+    - date: October 2026
+      title: Generalizing Robots to the Real World
+      subtitle: Purdue University Applied AI Research Center Seminar
+      note: Invited Talk
+    - date: May 2026
+      title: Sensitivity Analysis for Robust Robot Motion Planning
+      subtitle: LAAS-CNRS Robotics Workshop
+      note: Invited Talk
+    - date: December 2025
+      title: 'Embracing the Unknown: Robust Robotics in Uncertain Environments'
+      subtitle: LIRMM Interactive Digital Humans Seminar
+      note: Invited Talk
+    - date: November 2025
+      title: 'Embracing the Unknown: Robust Robotics in Uncertain Environments'
+      subtitle: Loria Human-Centered Robotics Seminar
+      note: Invited Talk
+    - date: October 2025
+      title: Robust RL Navigation Via Sensitivity-Aware Observation Augmentation
+      subtitle: 'IROS Workshop on The Art of Robustness: Surviving Failures in Robotics'
+      note: Poster Presentation
+    - date: February 2025
+      title: What Can a PhD Student Learn About Robots That an AI Can’t?
+      subtitle: LAAS-CNRS Robotics and Interactions Seminar
+      note: Invited Talk
+    - date: September 2024
+      title: Improving Equity in Robot Deployment
+      subtitle: University of Tennessee Center for Biomedical Informatics Seminar
+      note: Invited Talk
+    - date: May 2024
+      title: Designing Safe Quadrupedal Gaits
+      subtitle: ICRA Advancements in Trajectory Optimization and MPC for Legged Systems Workshop
+      note: Poster Presentation
+    - date: April 2024
+      title: 'Navigating a Complex World: How to Bring Robots Into the Wild'
+      subtitle: New York University Dynamical Systems Lab Seminar
+      note: Invited Talk
+    - date: February 2024
+      title: An Engineering Perspective on Legislation Challenges for Autonomous Delivery Robots
+      subtitle: Georgia Tech Solving for X Workshop
+      note: Invited Talk
+    - date: October 2023
+      title: Grounding Robot Navigation in Self-Defense Law
+      subtitle: WeRobot
+      note: Poster Presentation
+    - date: July 2023
+      title: Convergent Planning and Control of Legged Robots
+      subtitle: IEEE RAS TC on Model-Based Optimization for Robotics Poster Session
+      note: Poster Presentation
+    - date: March 2023
+      title: Convergent Planning and Control of Legged Robots
+      subtitle: Carnegie Mellon Mechanical Engineering PhD Symposium
+      note: Poster Presentation
+    - date: June 2022
+      title: Convergent iLQR for Underactuated Hybrid Dynamical Systems
+      subtitle: RSS Risk Aware Decision Making Workshop
+      note: Lightning Talk
+    - date: March 2022
+      title: Hybrid Event Shaping to Generate Stable Robotic Gaits
+      subtitle: Carnegie Mellon Locomotion Seminar
+      note: Invited Talk
+  - title: Organization
+    entries:
+    - date: '2027'
+      title: Florida Conference on Recent Advances in Robotics
+      note: Program Chair
+    - date: '2024'
+      title: Georgia Tech Solving for X Workshop
+      note: Session Organizer
+  - title: Editorial
+    entries:
+    - date: '2027'
+      title: IEEE International Conference on Robotics and Automation
+      note: Associate Editor
+    - date: 2025 &amp; 2026
+      title: IEEE International Conference on Intelligent Robots and Systems
+      note: Associate Editor
+  - title: Additional Conferences
+    entries:
+    - date: April 2024
+      title: Ethical and Legal Dilemmas of Autonomous Weapons in War and National Security Conference
+      note: Invited Discussant
+    - date: September 2022
+      title: WeRobot
+      note: Participant

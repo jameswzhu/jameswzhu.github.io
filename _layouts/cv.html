@@ -1,0 +1,41 @@
+---
+layout: page
+---
+
+{% assign cv = site.data.cv %}
+
+<div class="cv-top">
+  <a class="button" href="{{ '/assets/pdf/James_Zhu_CV.pdf' | relative_url }}"><i class="fas fa-file-download" aria-hidden="true"></i> Download PDF</a>
+  {% if cv.updated %}<span class="cv-updated">Last updated {{ cv.updated | date: "%B %-d, %Y" }}</span>{% endif %}
+</div>
+
+{{ content }}
+
+<nav class="area-jump cv-jump" aria-label="CV sections">
+  {% for section in cv.sections %}
+  <a href="#{{ section.id }}">{{ section.title }}</a>
+  {% endfor %}
+</nav>
+
+{% for section in cv.sections %}
+<section class="cv-section" id="{{ section.id }}">
+  <h2 class="cv-section-title">{{ section.title }}</h2>
+  {% for group in section.groups %}
+    {% if group.title != "" %}<h3 class="area-subhead">{{ group.title }}</h3>{% endif %}
+    <ol class="cv-list">
+      {% for e in group.entries %}
+      <li class="cv-entry{% unless e.date %} cv-entry-nodate{% endunless %}">
+        {% if e.date %}<div class="cv-date">{{ e.date }}</div>{% endif %}
+        <div class="cv-body">
+          <div class="cv-title">{{ e.title }}</div>
+          {% if e.subtitle or e.location %}
+          <div class="cv-sub">{{ e.subtitle }}{% if e.subtitle and e.location %} &middot; {% endif %}{{ e.location }}</div>
+          {% endif %}
+          {% if e.note %}<div class="cv-note">{{ e.note }}</div>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  {% endfor %}
+</section>
+{% endfor %}
