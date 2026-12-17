@@ -2,10 +2,6 @@
 layout: page
 title: Outreach
 ---
-<figure class="page-figure">
-  <img src="/assets/img/gwens_girls-min.jpg" alt="Gwen’s Girls robotics outreach session" width="600" />
-</figure>
-
 I firmly believe that universities have the responsibility to form close connections to their surrounding communities.
 Here are the outreach programs I have been involved in:
 
@@ -16,3 +12,7 @@ Here are the outreach programs I have been involved in:
 </ul>
 
 Additionally, during my internship at The AI Institute in 2024, I worked very closely with two partner food pantries in Cambridge: [The Margaret Fuller Neighborhood House](https://margaretfullerhouse.org/service-overview/food-pantry/) and [The East End House](https://eastendhouse.org/get-involved/). Both of these organizations are doing great work in the community.
+
+<figure class="page-figure">
+  <img src="/assets/img/gwens_girls-min.jpg" alt="Gwen’s Girls robotics outreach session" width="600" />
+</figure>
