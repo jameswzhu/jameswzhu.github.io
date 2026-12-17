@@ -35,14 +35,14 @@ jobs:
       - name: Find the CV repository
         id: find
         env:
-          TOKEN: ${{ secrets.CV_REPO_TOKEN || github.token }}
+          TOKEN: ${{ secrets.CV || github.token }}
         run: |
           code=$(curl -s -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $TOKEN" "https://api.github.com/repos/$CV_REPO")
           if [ "$code" = "200" ]; then
             echo "found=true" >> "$GITHUB_OUTPUT"
           else
             echo "found=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::Can't reach $CV_REPO yet (HTTP $code). If it's private, add a CV_REPO_TOKEN secret. Nothing to do."
+            echo "::notice::Can't reach $CV_REPO yet (HTTP $code). If it's private, add a CV secret. Nothing to do."
           fi
 
       - name: Check out the CV
@@ -51,7 +51,7 @@ jobs:
         with:
           repository: ${{ env.CV_REPO }}
           path: cv-source
-          token: ${{ secrets.CV_REPO_TOKEN || github.token }}
+          token: ${{ secrets.CV || github.token }}
 
       - name: Has the CV changed?
         id: check
