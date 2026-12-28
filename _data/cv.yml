@@ -1,6 +1,6 @@
 # Generated from the Overleaf CV by scripts/cv_to_yaml.py.
 # Do not edit by hand: changes are overwritten the next time the CV syncs.
-updated: '2026-12-16'
+updated: '2026-12-27'
 sections:
 - title: Education
   id: education
@@ -23,6 +23,10 @@ sections:
   groups:
   - title: Professional
     entries:
+    - date: Incoming September 2027
+      title: University of Massachusetts Amherst
+      subtitle: Teaching Faculty
+      location: Amherst, Massachusetts
     - date: July 2026 – Current
       title: University of Miami
       subtitle: Postdoctoral Associate
