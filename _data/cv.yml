@@ -1,6 +1,6 @@
 # Generated from the Overleaf CV by scripts/cv_to_yaml.py.
 # Do not edit by hand: changes are overwritten the next time the CV syncs.
-updated: '2026-12-27'
+updated: '2026-12-30'
 sections:
 - title: Education
   id: education
@@ -138,6 +138,9 @@ sections:
       note: 2024 Proceedings of the IEEE
   - title: Conference Papers
     entries:
+    - title: Dynamic Ergodic Sampling for Reconstructing Marine Currents from Pollutant Observations
+      subtitle: Farhad Ibrahimzade, <strong>James Zhu</strong>, and Pinhas Ben-Tzvi
+      note: '2027 Marine AI and Robotics for Innovation and Sustainability: Advancing Intelligence to Preserve Marine Biodiversity'
     - title: Contact-Robust Trajectory Planning via Parametric Sensitivity Analysis for Hybrid Robotic Systems
       subtitle: Tommaso Belvedere<sup>*</sup>, <strong>James Zhu<sup>*</sup></strong>, Marco Cognetti, and Paolo Robuffo Giordano
       note: 2026 IEEE International Conference on Robotics and Automation
@@ -164,9 +167,6 @@ sections:
     - title: Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types
       subtitle: <strong>James Zhu</strong>, David Ologan, George Ortiz, Thomas Chun Fai Lee, Selvin Garcia Gonzalez, Ardalan Tajbakhsh, Pinhas Ben-Tzvi, and Aaron M Johnson
       note: 'Under Review: IEEE International Conference on Robotics and Automation'
-    - title: Dynamic Ergodic Sampling for Reconstructing Marine Currents from Pollutant Observations
-      subtitle: Farhad Ibrahimzade, <strong>James Zhu</strong>, and Pinhas Ben-Tzvi
-      note: 'Under Review: Marine AI and Robotics for Innovation and Sustainability: Advancing Intelligence to Preserve Marine Biodiversity'
     - title: Development and Experimental Validation of a Novel Quadruped Robot with a Versatile Robotic Tail
       subtitle: Yujiong Liu, Fnu Heman, <strong>James Zhu</strong>, and Pinhas Ben-Tzvi
       note: 'Under Review: Journal of Mechanisms and Robotics'
