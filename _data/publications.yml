@@ -12,6 +12,16 @@
 #   featured  true = highlighted on the Research page for its area
 #   equal     true = first two authors contributed equally (adds a note)
 
+- title: "Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents"
+  authors: "Farhad Ibrahimzade, James Zhu, and Pinhas Ben-Tzvi"
+  venue: "Marine AI and Robotics for Innovation and Sustainability: Advancing Intelligence to Preserve Marine Biodiversity"
+  year: 2027
+  type: conference
+  status: published
+  areas: [uncertainty]
+  link: "https://arxiv.org/abs/2612.07807"
+  featured: true
+
 - title: "Contact-Robust Trajectory Planning via Parametric Sensitivity Analysis for Hybrid Robotic Systems"
   authors: "Tommaso Belvedere*, James Zhu*, Marco Cognetti, and Paolo Robuffo Giordano"
   equal: true
@@ -21,16 +31,6 @@
   status: published
   areas: [legged]
   link: "https://ieeexplore.ieee.org/document/11697257"
-  featured: true
-
-- title: "Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents"
-  authors: "Farhad Ibrahimzade, James Zhu, and Pinhas Ben-Tzvi"
-  venue: "arXiv preprint arXiv:2612.07807"
-  year: 2026
-  type: preprint
-  status: published
-  areas: [uncertainty]
-  link: "https://arxiv.org/abs/2612.07807"
   featured: true
 
 - title: "Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types"
