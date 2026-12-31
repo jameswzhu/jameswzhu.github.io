@@ -138,7 +138,7 @@ sections:
       note: 2024 Proceedings of the IEEE
   - title: Conference Papers
     entries:
-    - title: Dynamic Ergodic Sampling for Reconstructing Marine Currents from Pollutant Observations
+    - title: Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents
       subtitle: Farhad Ibrahimzade, <strong>James Zhu</strong>, and Pinhas Ben-Tzvi
       note: '2027 Marine AI and Robotics for Innovation and Sustainability: Advancing Intelligence to Preserve Marine Biodiversity'
     - title: Contact-Robust Trajectory Planning via Parametric Sensitivity Analysis for Hybrid Robotic Systems
